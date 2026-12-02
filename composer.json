@@ -16,7 +16,7 @@
     ],
     "require": {
         "twig/twig": "^3.31",
-        "wp-cli/i18n-command": "^2.5"
+        "wp-cli/i18n-command": "^2.7"
     },
     "require-dev": {
         "slevomat/coding-standard": "^8.14",
