@@ -15,7 +15,7 @@
         }
     ],
     "require": {
-        "twig/twig": ">=3.0 <3.29",
+        "twig/twig": "^3.31",
         "wp-cli/i18n-command": "^2.5"
     },
     "require-dev": {
